@@ -12,7 +12,7 @@ This project is a **data-focused UI automation suite** built with **Playwright**
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 - pages/ # Dashboard page object (table interactions)
 - tests/ # Data-driven UI test cases
 
